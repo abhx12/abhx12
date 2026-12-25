@@ -62,9 +62,9 @@ interesting collaborations.**
 
 <td width="40%" align="center">
 
-<img src="./assests/coding.gif"
+<img src="./assests/desk.gif"
      width="100%"
-     alt="Coding on a rainy evening in Chennai">
+     alt="My workspace and interests">
 
 </td>
 </tr>
