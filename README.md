@@ -1,16 +1,78 @@
-## Hi there 👋
+<!-- HEADER BANNER -->
 
-<!--
-**abhx12/abhx12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/banner.png"
+       width="100%"
+       alt="Rainy evening in Chennai">
+</p>
 
-Here are some ideas to get you started:
+# J R Abhishek
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Full Stack Developer · Chennai, India**
+
+[Portfolio ↗](YOUR_PORTFOLIO_URL) ·
+[Resume ↗](YOUR_RESUME_URL) ·
+[LinkedIn ↗](YOUR_LINKEDIN_URL)
+
+---
+
+## About me
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+I'm Abhishek, a full stack developer from Chennai
+who enjoys turning everyday problems into software.
+
+- Building applications across the frontend and backend.
+- Exploring distributed systems, networking and AI.
+- Interested in understanding how things work internally.
+- Usually playing chess or watching football and Formula 1
+  when I'm away from my keyboard.
+- Open to job opportunities and freelance projects.
+
+</td>
+
+<td width="40%">
+
+<img src="./assets/coding.gif"
+     width="100%"
+     alt="Coding on a rainy evening">
+
+</td>
+</tr>
+</table>
+
+---
+
+## Selected work
+
+| Project | Repository |
+| :--- | :--- |
+| AlmaMatters | [Explore ↗](https://github.com/abhx12/AlmaMatters) |
+| Dynamic-Bots | [Explore ↗](https://github.com/abhx12/Dynamic-Bots) |
+| JobMaxxing | [Explore ↗](https://github.com/abhx12/JobMaxxing) |
+| Nexora | [Explore ↗](https://github.com/abhx12/nexora) |
+
+---
+
+## Tools I work with
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css&theme=dark">
+
+### Development
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,bootstrap&theme=dark">
+
+### Databases & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,linux,git,github&theme=dark">
+
+---
+
+<p align="center">
+  <em>Built in Chennai, usually after midnight.</em>
+</p>
