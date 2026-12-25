@@ -1,7 +1,7 @@
 <!-- HEADER BANNER -->
 
 <p align="center">
-  <img src="./assets/banner.png"
+  <img src="./assests/banner.png"
        width="100%"
        alt="Rainy evening in Chennai">
 </p>
@@ -36,7 +36,7 @@ who enjoys turning everyday problems into software.
 
 <td width="40%">
 
-<img src="./assets/coding.gif"
+<img src="./assests/coding.gif"
      width="100%"
      alt="Coding on a rainy evening">
 
