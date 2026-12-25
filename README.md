@@ -1,7 +1,7 @@
 <!-- ==================== BANNER ==================== -->
 
 <p align="center">
-  <img src="./assests/banner.png"
+  <img src="./assests/banner.gif"
        width="100%"
        alt="Chennai After Hours">
 </p>
