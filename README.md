@@ -237,12 +237,11 @@ I'd love to hear from you.
 
 <!-- ==================== FOOTER ==================== -->
 
-<img src="./assests/footer.gif"
-     width="100%"
-     alt="Chennai coastline at night">
+<img src="./assests/footer.gif" width="100%"
+     alt="Between Two Worlds">
 
 <p align="center">
-  <i>Built in Chennai, usually after midnight.</i>
+  <i>Somewhere between imagination and implementation.</i>
 </p>
 
 <p align="center">
