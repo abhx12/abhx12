@@ -198,6 +198,13 @@ If you're curious about the idea, give it a try.
 <br>
 
 <!-- ==================== CONTACT ==================== -->
+## Chennai by contributions
+
+<img src="./assests/skyline.svg"
+     width="100%"
+     alt="My GitHub contribution skyline">
+
+<br>
 
 ## Let's connect
 
@@ -229,6 +236,10 @@ I'd love to hear from you.
 ---
 
 <!-- ==================== FOOTER ==================== -->
+
+<img src="./assests/footer.gif"
+     width="100%"
+     alt="Chennai coastline at night">
 
 <p align="center">
   <i>Built in Chennai, usually after midnight.</i>
