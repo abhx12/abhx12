@@ -10,9 +10,10 @@
 
 **Full Stack Developer · Chennai, India**
 
-[Portfolio ↗](YOUR_PORTFOLIO_URL) ·
-[Resume ↗](YOUR_RESUME_URL) ·
-[LinkedIn ↗](YOUR_LINKEDIN_URL)
+[Portfolio ↗](https://jrabhishek-psi.vercel.app/) ·
+[Resume ↗](https://jrabhishek-psi.vercel.app/resume/JR-Abhishek-Resume.pdf) ·
+[LinkedIn ↗](https://www.linkedin.com/in/abhishek-j-r/) ·
+[Email ↗](mailto:jrabhishek2006@gmail.com)
 
 ---
 
