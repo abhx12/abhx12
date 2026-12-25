@@ -237,7 +237,7 @@ I'd love to hear from you.
 
 <!-- ==================== FOOTER ==================== -->
 
-<img src="./assests/footer.gif?v=2"
+<img src="https://raw.githubusercontent.com/abhx12/abhx12/main/assests/arcane-footer.gif"
      width="100%"
      alt="Between Two Worlds">
 
