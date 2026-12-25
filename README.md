@@ -237,7 +237,8 @@ I'd love to hear from you.
 
 <!-- ==================== FOOTER ==================== -->
 
-<img src="./assests/footer.gif" width="100%"
+<img src="./assests/footer.gif?v=2"
+     width="100%"
      alt="Between Two Worlds">
 
 <p align="center">
