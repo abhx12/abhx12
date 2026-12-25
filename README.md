@@ -1,9 +1,9 @@
 <!-- HEADER BANNER -->
 
 <p align="center">
-  <img src="./assests/banner.png"
+  <img src="./assests/banner.gif"
        width="100%"
-       alt="Rainy evening in Chennai">
+       alt="Chennai After Hours">
 </p>
 
 # J R Abhishek
