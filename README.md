@@ -78,81 +78,43 @@ interesting collaborations.**
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
+<a href="https://github.com/abhx12/Dynamic-Bots"><img src="./assests/dynamic-bots.gif" width="100%" alt="Two chess knights exchanging signals"></a>
 
-### ♞ Dynamic-Bots
+### [Dynamic-Bots ↗](https://github.com/abhx12/Dynamic-Bots)
 
-**Can a machine learn to play chess like you?**
-
-An imitation learning platform that studies a player's
-public Lichess games to recreate their playing style,
-opening preferences and decision-making patterns.
-
-`Machine Learning` `Chess` `Imitation Learning`
-
-[Source Code ↗](https://github.com/abhx12/Dynamic-Bots)
-&nbsp; · &nbsp;
-[Live Demo ↗](https://dynamic-bots.vercel.app/)
+Learns from a player’s Lichess games to recreate their opening choices and playing style. [Try it ↗](https://dynamic-bots.vercel.app/)
 
 </td>
-
 <td width="50%" valign="top">
+<a href="https://github.com/abhx12/nexora"><img src="./assests/nexora.gif" width="100%" alt="Silk on a handloom"></a>
 
-### 🧵 Nexora
+### [Nexora ↗](https://github.com/abhx12/nexora)
 
-**Managing a silk business from a single application.**
-
-A business management system for silk-yarn trading
-and production, bringing inventory, orders, payments,
-outsourcing and accounting into one place.
-
-`Inventory` `Accounting` `Business Management`
-
-[Source Code ↗](https://github.com/abhx12/nexora)
+Tracks silk yarn from purchase through production and delivery, linking inventory with payments.
 
 </td>
-
 </tr>
-
 <tr>
-
 <td width="50%" valign="top">
+<a href="https://github.com/abhx12/AlmaMatters"><img src="./assests/almamatters.gif" width="100%" alt="Students walking across campus"></a>
 
-### 🎓 AlmaMatters
+### [AlmaMatters ↗](https://github.com/abhx12/AlmaMatters)
 
-**Connecting students with their alumni network.**
-
-A platform that helps institutions manage alumni
-relationships, coordinate events and enable mentorship
-between students and graduates.
-
-`Networking` `Mentorship` `Full Stack`
-
-[Source Code ↗](https://github.com/abhx12/AlmaMatters)
+Connects students with alumni for mentoring and helps institutions coordinate events.
 
 </td>
-
 <td width="50%" valign="top">
+<a href="https://github.com/abhx12/JobMaxxing"><img src="./assests/jobmaxxing.gif" width="100%" alt="Internship dashboard"></a>
 
-### 💼 JobMaxxing
+### [JobMaxxing ↗](https://github.com/abhx12/JobMaxxing)
 
-**Making internship searches less repetitive.**
-
-An opportunity aggregation platform that collects
-internship listings through web scraping and APIs,
-bringing them together in a unified dashboard.
-
-`Web Scraping` `Automation` `APIs`
-
-[Source Code ↗](https://github.com/abhx12/JobMaxxing)
+Brings internship listings into one dashboard so students can compare opportunities in one place.
 
 </td>
-
 </tr>
 </table>
 
-<br>
 
 <!-- ==================== SYSTEMS ==================== -->
 
